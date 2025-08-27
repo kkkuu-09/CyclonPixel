@@ -1,0 +1,376 @@
+{
+	"easycom": {
+		"^u-(.*)": "@/uview-ui/components/u-$1/u-$1.vue"
+	},
+	"subPackages": [
+		{
+			"root": "pagesA",
+			"pages": []
+		},
+		{
+			"root": "pagesB",
+			"pages": []
+		}
+	],
+	"preloadRule": {},
+	"pages": [
+		// {
+		// 	"path": "pages/gain/gain",
+		// 	"style": {
+		// 		"navigationBarTitleText": "",
+		// 		"navigationStyle": "custom"
+		// 	}
+		// },
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+				// "enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/login/forget",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationBarBackgroundColor": "white"
+				// "enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/index/transfer",
+			"style": {
+				"navigationBarTitleText": "转账"
+			}
+		},
+		{
+			"path": "pages/index/withdraw",
+			"style": {
+				"navigationBarTitleText": "WithDraw"
+			}
+		},
+		{
+			"path": "pages/index/swap",
+			"style": {
+				"navigationBarTitleText": "换汇"
+			}
+		},
+		{
+			"path": "pages/index/Qrcode",
+			"style": {
+				"enablePullDownRefresh": true,
+				"navigationBarTitleText": "Receive",
+				"navigationBarBackgroundColor": "# 000000",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/index/singleqrcode",
+			"style": {
+				"navigationBarTitleText": "receive",
+				"navigationBarBackgroundColor": "# 000000",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/index/send",
+			"style": {
+				"navigationBarTitleText": "TG联系人发送",
+				"navigationBarBackgroundColor": "# 000000",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/index/codesend",
+			"style": {
+				"navigationBarTitleText": "付款码发送",
+				"navigationBarBackgroundColor": "# 000000",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/index/precodesend",
+			"style": {
+				"navigationBarTitleText": "付款码发送",
+				"navigationBarBackgroundColor": "# 000000",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/index/addresssend",
+			"style": {
+				"navigationBarTitleText": "地址/票据发送",
+				"navigationBarBackgroundColor": "# 000000",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/index/history",
+			"style": {
+				"navigationBarTitleText": "withdraw list"
+			}
+		},
+		{
+			"path": "pages/prompt/prompt",
+			"style": {
+				"app-plus": {
+					"titleNView": {
+						"autoBackButton": false
+					}
+				},
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/information/information",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+				// "enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/withdrawlist/index",
+			"style": {
+				"navigationBarTitleText": "withdraw list"
+				// "navigationBarTitleText": "",
+				// "navigationStyle": "custom"
+				// "enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/rate/rate",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/rate/conversion",
+			"style": {
+				"navigationBarTitleText": "兑换"
+			}
+		},
+		{
+			"path": "pages/setting/setting",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/setting/inviteFriendsBonus",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/setting/password",
+			"style": {
+				"navigationBarTitleText": "交易密码"
+			}
+		},
+		{
+			"path": "pages/setting/newpwd",
+			"style": {
+				"navigationBarTitleText": "设置交易密码"
+			}
+		},
+		{
+			"path": "pages/setting/localCurrency",
+			"style": {
+				"navigationBarTitleText": "当地货币"
+			}
+		},
+		{
+			"path": "pages/bankCard/bankCard",
+			"style": {
+				"navigationBarTitleText": "Manage Wallets",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"titleNView": {
+						"buttons": [
+							{
+								"text": "\ue61e",
+								"fontSrc": "/static/iconfont.ttf",
+								"fontSize": "22px"
+							}
+						]
+					}
+				}
+			}
+		},
+		{
+			"path": "pages/bankCard/add",
+			"style": {
+				"navigationBarTitleText": "Manage Wallets",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/earn/earn",
+			"style": {
+				"enablePullDownRefresh": true,
+				"navigationStyle": "custom"
+				// "enablePullDownRefresh": true,
+				// "navigationBarTitleText": "receive",
+				// "navigationBarBackgroundColor": "# 000000",
+				// "navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/history/history",
+			"style": {
+				"enablePullDownRefresh": true,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/index/tokenindex",
+			"style": {
+				"enablePullDownRefresh": false
+				// "navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/transfer/transfer",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/transfer/invoiceSend",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/transfer/transferDetail",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/transfer/receive",
+			"style": {}
+		},
+		{
+			"path": "pages/transfer/tradeDetail",
+			"style": {}
+		},
+		{
+			"path": "pages/transfer/receiveDetail",
+			"style": {}
+		},
+		{
+			"path": "pages/transfer/selectToken",
+			"style": {
+				"enablePullDownRefresh": true
+				// "navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "uview-ui/components/u-code-input/u-code-input",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/signin/signin",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/dailySign/dailySign",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path" : "pages/morelist/morelist",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/setting/newPage",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/setting/newQRcode",
+			"style" : 
+			{
+				"enablePullDownRefresh": true,
+				"navigationBarTitleText": "Invite",
+				"navigationBarBackgroundColor": "# 000000",
+				"navigationBarTextStyle": "white"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "",
+		"navigationBarBackgroundColor": "rgb(242,246,247)",
+		"backgroundColor": "#f2f6f7"
+	},
+	"tabBar": {
+		"color": "#909399",
+		"selectedColor": "#333333",
+		"backgroundColor": "#FFFFFF",
+		// "borderStyle": "black",
+		"list": [
+			// {
+			// 	"pagePath": "pages/history/history",
+			// 	"text": "History",
+			// 	"iconPath": "static/image/data.png",
+			// 	"selectedIconPath": "static/image/data-active.png"
+			// },
+			{
+				"text": "Games",
+				"pagePath": "pages/index/index",
+				"iconPath": "static/image/wallect.png",
+				"selectedIconPath": "static/image/wallect-active.png"
+			},
+			// {
+			// 	"pagePath": "pages/gain/gain",
+			// 	"text": "Games",
+			// 	"iconPath": "static/image/gain.png",
+			// 	"selectedIconPath": "static/image/gain-active.png"
+			// },
+			{
+				"pagePath": "pages/setting/newQRcode",
+				"text": "Invite",
+				"iconPath": "/static/image/inviteicon.png",
+				"selectedIconPath": "/static/image/inviteicon_active.png"
+			},
+			{
+				"pagePath": "pages/earn/earn",
+				"text": "Earn",
+				"iconPath": "static/image/earn.png",
+				"selectedIconPath": "static/image/earn-active.png"
+			},
+			{
+				"pagePath": "pages/setting/newPage",
+				"text": "Home",
+				"iconPath": "static/image/home.png",
+				"selectedIconPath": "static/image/home_active.png"
+			}
+		]
+	}
+}

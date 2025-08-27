@@ -1,0 +1,10 @@
+{
+  "status": "success",
+  "message": "Get Disqus config succeeded",
+  "result": {
+    "admin": "surmon",
+    "forum": "surmon",
+    "publicKey": "DISQUS.publicKey",
+    "authorizeURL": "authorizeURL"
+  }
+}

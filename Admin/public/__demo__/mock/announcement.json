@@ -1,0 +1,73 @@
+{
+  "status": "success",
+  "message": "Get announcements succeeded",
+  "result": {
+    "data": [
+      {
+        "state": 0,
+        "_id": "60c2cf0dce71cd0b743fb001",
+        "content": "应无所住，而生其心",
+        "created_at": "2024-03-14T10:04:45.085Z",
+        "updated_at": "2024-03-26T18:38:24.704Z",
+        "id": 8
+      },
+      {
+        "state": 0,
+        "_id": "60c2cf0dce41cd0b743fb001",
+        "content": "一切有为法，如梦幻泡影",
+        "created_at": "2023-07-14T10:04:45.085Z",
+        "updated_at": "2023-07-26T18:38:24.704Z",
+        "id": 7
+      },
+      {
+        "state": 0,
+        "_id": "60c2cf0dce41cd0b74cfb001",
+        "content": "今天天气很好",
+        "created_at": "2021-07-14T10:04:45.085Z",
+        "updated_at": "2021-07-26T18:38:24.704Z",
+        "id": 6
+      },
+      {
+        "state": 1,
+        "_id": "60c2cf0dce41cd0b74cfb003",
+        "content": "今天的食物非常美味 🍜",
+        "created_at": "2021-06-11T02:48:45.477Z",
+        "updated_at": "2021-06-11T02:48:45.477Z",
+        "id": 5
+      },
+      {
+        "state": 0,
+        "_id": "60c2cf0dce41cd0b74cfb002",
+        "content": "今天很开心～",
+        "created_at": "2021-06-09T15:23:42.855Z",
+        "updated_at": "2021-06-09T15:23:42.855Z",
+        "id": 4
+      },
+      {
+        "state": 0,
+        "_id": "60c2cf0dce41cd0b74cfb006",
+        "content": "今天 A 股大跌",
+        "created_at": "2021-03-03T08:35:51.788Z",
+        "updated_at": "2021-03-03T08:35:51.788Z",
+        "id": 3
+      },
+      {
+        "state": 1,
+        "_id": "60c2cf0dce41cd0b74cfb007",
+        "content": "今天抄顶 😢",
+        "created_at": "2021-02-23T17:15:13.459Z",
+        "updated_at": "2021-02-23T17:15:13.459Z",
+        "id": 2
+      },
+      {
+        "state": 1,
+        "_id": "60c2cf0dce41cd0b74cfb008",
+        "content": "Happy new year! 🎉",
+        "created_at": "2020-12-31T14:21:03.724Z",
+        "updated_at": "2020-12-31T14:21:03.724Z",
+        "id": 1
+      }
+    ],
+    "pagination": { "total": 6, "current_page": 1, "total_page": 1, "per_page": 16 }
+  }
+}

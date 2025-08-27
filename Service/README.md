@@ -1,0 +1,71 @@
+<br />
+
+<p align="center">
+  <a href="https://github.com/surmon-china/nodepress" target="blank">
+    <img src="https://raw.githubusercontent.com/surmon-china/nodepress/main/logo.png" height="96" alt="nodepress Logo" />
+  </a>
+</p>
+
+# NodePress
+
+[![nodepress](https://raw.githubusercontent.com/surmon-china/nodepress/main/badge.svg)](https://github.com/surmon-china/nodepress)
+&nbsp;
+[![GitHub stars](https://img.shields.io/github/stars/surmon-china/nodepress.svg?style=for-the-badge)](https://github.com/surmon-china/nodepress/stargazers)
+&nbsp;
+[![GitHub issues](https://img.shields.io/github/issues-raw/surmon-china/nodepress.svg?style=for-the-badge)](https://github.com/surmon-china/nodepress/issues)
+&nbsp;
+[![Uptime Robot ratio (30 days)](https://img.shields.io/uptimerobot/ratio/m791570584-8027b44860687b0ac0af7b4c?style=for-the-badge)](https://stats.uptimerobot.com/Q2k7OTXxJN/791570584)
+&nbsp;
+[![GitHub license](https://img.shields.io/github/license/surmon-china/nodepress.svg?style=for-the-badge)](/LICENSE)
+
+**RESTful API service for [cyclonpixel.com](https://github.com/surmon-china/cyclonpixel.com) blog, powered by [NestJS](https://github.com/nestjs/nest), required [MongoDB](https://www.mongodb.com/) & [Redis](https://redis.io/).**
+
+适用于 [cyclonpixel.com](https://github.com/surmon-china/cyclonpixel.com) 的 RESTful API 服务端应用；基于 [NestJS](https://github.com/nestjs/nest) 开发，需安装 [MongoDB](https://www.mongodb.com/) 和 [Redis](https://redis.io/) 方可完整运行。
+
+- [Changelog](/CHANGELOG.md#changelog)
+- [API Documentation](https://github.cyclonpixel.com/nodepress)
+- [Architecture Documentation](/DOCUMENTATION.md)
+
+**Related [Projects](https://github.com/stars/surmon-china/lists/surmon-me)**
+
+- **SSR Blog:** [`cyclonpixel.com`](https://github.com/surmon-china/cyclonpixel.com) powered by Vue(3)
+- **Blog admin:** [`surmon.admin`](https://github.com/surmon-china/surmon.admin) powered by React & [`Veact`](https://github.com/veactjs/veact)
+- **Blog native app:** [`cyclonpixel.com.native`](https://github.com/surmon-china/cyclonpixel.com.native) powered by react-native
+
+---
+
+### Development
+
+```bash
+$ pnpm install
+
+# dev
+$ pnpm run start:dev
+
+# test
+$ pnpm run lint
+$ pnpm run test
+$ pnpm run test:e2e
+$ pnpm run test:cov
+$ pnpm run test:watch
+
+# build
+$ pnpm run build
+
+# run
+$ pnpm run start:prod
+```
+
+### Actions
+
+- Any PR open → `CI:Build test`
+- New tag `v*` → `CI:Create release`
+- Release created → `CI:Deploy` → `CI:Execute server deploy script`
+
+### Changelog
+
+Detailed changes for each release are documented in the [release notes](/CHANGELOG.md).
+
+### License
+
+Licensed under the [MIT](/LICENSE) License.

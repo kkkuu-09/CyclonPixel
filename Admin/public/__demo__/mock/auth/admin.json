@@ -1,0 +1,10 @@
+{
+  "status": "success",
+  "message": "Get admin profile succeeded",
+  "result": {
+    "name": "Admin",
+    "slogan": "Surmon.me admin system",
+    "email": "admin@example.com",
+    "avatar": "/surmon.admin/images/nodepress.png"
+  }
+}

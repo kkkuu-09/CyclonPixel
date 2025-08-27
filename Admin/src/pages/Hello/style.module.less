@@ -1,0 +1,43 @@
+@import '@/styles/mixins.less';
+@import '@/styles/variables.less';
+
+.helloPage {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  // background-color: @body-background;
+  background-image: url('/public/images/login_bg.webp');
+  background-size: 100% auto;
+  background-position: top;
+  background-repeat: no-repeat;
+
+  // 在 styles 模块中添加一个新的样式类
+
+
+
+  .icon {
+    font-size: 5em;
+    user-select: none;
+    cursor: pointer;
+    text-align: center;
+    filter: grayscale(1);
+
+    &:hover {
+      filter: grayscale(0);
+    }
+  }
+
+  .input {
+    // padding: @gap;
+    // font-size: @font-size-h3;
+    // text-align: center;
+    // background-color: @module-background;
+  }
+
+  .loginForm {
+    width: 500px;
+  }
+
+}
